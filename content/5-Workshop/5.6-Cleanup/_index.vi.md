@@ -10,9 +10,7 @@ Chúc mừng bạn đã hoàn thành Workshop triển khai CoupleLife AI trên A
 
 Khi không còn sử dụng ứng dụng, hãy dọn dẹp các tài nguyên đã tạo để tránh phát sinh chi phí. Trước khi bắt đầu, sao lưu dữ liệu cần giữ. Nếu đã bật workflow tự động triển khai, vào GitHub → **Actions**, chọn workflow và chọn **Disable workflow** trong menu `...`.
 
-{{% notice warning %}}
-Chỉ xóa tài nguyên đã tạo trong bài thực hành. Kiểm tra tên và VPC ID trước khi xác nhận. Không xóa Default VPC hoặc tài nguyên của ứng dụng khác. Snapshot và backup giữ lại có thể tiếp tục tính phí.
-{{% /notice %}}
+
 
 #### 1. Xóa CloudFront Distribution và AWS WAF
 
