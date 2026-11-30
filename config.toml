@@ -1,4 +1,4 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+baseURL = "https://zainhoang.github.io/AWS_Couple_Assistant/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
