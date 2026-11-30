@@ -1,9 +1,9 @@
 ---
-title: "AWS S3: Lifecycle configured to delete data, why can storage fees still be charged?" [1]
-date: 2026-11-04 [2]
-weight: 2 [2]
-chapter: false [2]
-pre: " <b> 3.2. </b> " [2]
+title: "AWS S3: Lifecycle configured to delete data, why can storage fees still be charged?" 
+date: 2026-11-04 
+weight: 2 
+chapter: false 
+pre: " <b> 3.2. </b> " 
 ---
 
 
