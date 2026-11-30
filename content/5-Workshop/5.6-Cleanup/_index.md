@@ -10,9 +10,7 @@ Congratulations on completing the CoupleLife AI Workshop on AWS. In this lab, yo
 
 When you no longer need the application, remove the resources created during the lab to avoid further charges. Back up any data you want to keep. If automatic deployment is enabled, open GitHub → **Actions**, select the workflow and choose **Disable workflow** from the `...` menu.
 
-{{% notice warning %}}
-Delete only resources created in this lab. Check their names and VPC IDs before confirming. Do not delete the default VPC or resources used by other applications. Retained snapshots and backups may continue to incur charges.
-{{% /notice %}}
+
 
 #### 1. Delete the CloudFront distribution and AWS WAF
 
